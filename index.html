@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Color Accessibility Checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Color Accessibility Checker</h1>
+    <p>Choose text and background colors to check their contrast.</p>
+
+    <section class="controls" aria-label="Color settings">
+      <label for="text">Text color</label>
+      <input type="color" id="text" value="#000000">
+
+      <label for="bg">Background color</label>
+      <input type="color" id="bg" value="#ffffff">
+    </section>
+
+    <section class="preview" id="preview" aria-live="polite">
+      <h2>Large text preview</h2>
+      <p class="large-text">The quick brown fox jumps over the lazy dog.</p>
+      <p>Normal text preview: The quick brown fox jumps over the lazy dog.</p>
+    </section>
+
+    <section class="results" aria-live="polite">
+      <h2>Contrast ratio: <span id="ratio">21.00</span>:1</h2>
+      <p>Normal text (4.5:1): <strong id="normal">PASS</strong></p>
+      <p>Large text (3:1): <strong id="large">PASS</strong></p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
